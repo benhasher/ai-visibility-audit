@@ -1,0 +1,13 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[branch "main"]
+	gk-last-accessed = 2026-01-12T06:09:50.756Z
+	gk-last-modified = 2026-01-12T05:52:47.451Z
+[remote "origin"]
+	url = https://github.com/benhasher/ai-visibility-audit.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
